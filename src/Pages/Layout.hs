@@ -12,6 +12,7 @@ import Servant.HTML.Lucid
 import System.Directory
 import System.FilePath
 import GHC.TypeLits
+import Servant (Tagged(..))
 import qualified Data.ByteString.Lazy.Char8 as ByteString
 import qualified Data.Map as Map
 
@@ -19,7 +20,7 @@ import Pages.CSS
 
 type API = 
   "index.html" :> Get '[HTML] (Html ()) :<|>
-  "style.css" :> Get '[CSS] CSS 
+  "style.css" :> Get '[CSS] CSS
 
 newtype FilePathSpec = FilePathSpec [String]
   deriving (Show, Read, Eq, Ord, Semigroup, Monoid)
