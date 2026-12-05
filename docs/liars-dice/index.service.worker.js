@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796437547|2758167';
+const CACHE_VERSION = '1796459189|2658387';
 /** @type {string} */
 const CACHE_PREFIX = 'liars-dice-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
